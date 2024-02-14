@@ -1,6 +1,6 @@
 Welcome to the assertHE wiki!
 
-I will try to describe the vision for the project in the section below. Since this will invariably be long I'll try to split this into sections.
+I will describe the vision for the project in the section below.
 
 # Objectives  
 - To provide those building models in R with a set of tools to help reduce the probability of errors in their code.  
@@ -67,6 +67,21 @@ pkgnet::CreatePackageReport('sicksickerPack')
 
 ![image](https://github.com/dark-peak-analytics/assertHE/assets/41961614/320a9b28-fc9f-4be2-8175-d5d3e46e8a23)
 
+# What does success look like
+
+How will we know this works? We will obtain a few health economic models written in R and use them as case studies:
+1. The sicksickerPack model (a simple teaching model)
+2. Alarid-Escudero F, Schrag D, Kuntz KM. [“CDX2 biomarker testing and adjuvant therapy for stage II colon cancer: An exploratory cost-effectiveness analysis”](https://www.sciencedirect.com/science/article/pii/S1098301521017472). Value in Health 2022; 25(3):409-418. The code is [on GitHub.](https://github.com/feralaes/cdx2cea).
+3. A project based [cost-effectiveness model](https://github.com/Bogdasayen/DOACs-AF-Economic-model) evaluating directly acting oral anticoagulants (DOACs) for prevention of stroke in atrial fibrillation.
 
 
+
+# Outputs
+
+1. An R package `assertHE` which contains the functionality described above.
+2. A presentation at R-HTA on 28th June 2024 in which we get feedback from nerds.#
+3. A presentation at NICE/ZIN/others where we get feedback from agencies.
+4. A request for feedback via a post & discussion forum on LinkedIn (aiming to appeal to consultancies/companies)
+5. A peer reviewed publication in an open-source journal.
+6. A bid for a research project to implement this during the model build and review.
 
