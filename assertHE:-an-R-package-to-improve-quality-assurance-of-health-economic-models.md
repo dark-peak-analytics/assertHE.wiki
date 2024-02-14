@@ -86,3 +86,7 @@ How will we know this works? We will obtain a few health economic models written
 5. A peer reviewed publication in an open-source journal.
 6. A bid for a research project to implement this during the model build and review.
 
+# More information
+
+If you've got this far, then great - more information can be found at this [early draft publication](https://docs.google.com/document/d/1YIUjpKpcpwa_RowHxgI8L-ZnUoRA7uB3XWP6wLT-hEg/edit?usp=sharing)
+
