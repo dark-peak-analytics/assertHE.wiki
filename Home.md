@@ -26,7 +26,7 @@ This is not particularly sexy, but is important to ensure the quality of models 
 Capacity to review models is limited, and reviewing models is not always the most thankful task. To help with this, we aim to develop a suite of functions which help to review a model submitted as either a package in R (ideal scenario) or an R project with functions stored in a folder (e.g. R or src) and tests for those functions stored in another (e.g. tests). The aim is that a reviewer will be able to run a function, for example:
 
 ```
-summarise_model("path_to_directory")
+assertHE::summarise_model("path_to_directory")
 ```
 
 ... and get in response a summary table containing the name and location of all functions in the directory, the cheers tag to which it relates (if any), the path to the file for the tests associated with each function, and the code coverage of the tests written for the function. For example the below table shows a project that has a two functions:
@@ -42,13 +42,15 @@ This provides a lot of information for a reviewer as to the extent to which the 
 
 In short - reviewers spend less time searching for bugs and checking code, more time critically appraising the model!
 
-A separate function will then provide information about how these functions fit together:
+# Nice to have
+
+Ideally a separate function will then provide information about how these functions fit together:
 
 ```
-visualise_model("path_to_directory")
+assertHE::visualise_model("path_to_directory")
 ```
 
-This will produce a diagram which shows how the functions are used (i.e. which functions call each other). This gives some indication of how to review the model. The below is an example of using the [pkgnet](https://github.com/uptake/pkgnet) to assess the open source example [sicksickerPack](https://github.com/dark-peak-analytics/sicksickerPack) which can be recreated using the following code:
+This will produce a diagram which shows how the functions are used together (i.e. which functions call each other). This gives some indication of how to review the model since reviewers will be able to see the edge functions (ones that should be easy to review in isolation) and the interior functions which both call and are called by other functions. It will also highlight functions that are not called by other functions. The below is an example of using the [pkgnet](https://github.com/uptake/pkgnet) to assess the open source example R package [sicksickerPack](https://github.com/dark-peak-analytics/sicksickerPack) which can be recreated using the following code. Note: This is for a **package**, and it is likely in the short term that models will not always be built in **packages** so we may want to think about whether we can adapt this for a **project**.
 
 ```
 # install sicksickerPack
@@ -65,7 +67,6 @@ pkgnet::CreatePackageReport('sicksickerPack')
 
 ![image](https://github.com/dark-peak-analytics/assertHE/assets/41961614/320a9b28-fc9f-4be2-8175-d5d3e46e8a23)
 
-Seeing how these functions fit together would be very valuable for reviewers.
 
 
 
