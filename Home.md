@@ -70,9 +70,10 @@ pkgnet::CreatePackageReport('sicksickerPack')
 # What does success look like
 
 How will we know this works? We will obtain a few health economic models written in R and use them as case studies:
-1. The sicksickerPack model (a simple teaching model)
-2. Alarid-Escudero F, Schrag D, Kuntz KM. [“CDX2 biomarker testing and adjuvant therapy for stage II colon cancer: An exploratory cost-effectiveness analysis”](https://www.sciencedirect.com/science/article/pii/S1098301521017472). Value in Health 2022; 25(3):409-418. The code is [on GitHub.](https://github.com/feralaes/cdx2cea).
+1. The very simple [sicksickerPack](https://github.com/dark-peak-analytics/sicksickerPack) model contained in a package.
+2. The model from [Alarid-Escudero et al. 2022](https://www.sciencedirect.com/science/article/pii/S1098301521017472) which is also in package structure as [cdx2cea on GitHub.](https://github.com/feralaes/cdx2cea).
 3. A project based [cost-effectiveness model](https://github.com/Bogdasayen/DOACs-AF-Economic-model) evaluating directly acting oral anticoagulants (DOACs) for prevention of stroke in atrial fibrillation.
+4. The hips teaching model used as a teaching tool at [Bristol?](https://github.com/Bogdasayen/hips_teaching_model)
 
 
 
