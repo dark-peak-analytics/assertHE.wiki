@@ -90,3 +90,12 @@ How will we know this works? We will obtain a few health economic models written
 
 If you've got this far, then great - more information can be found at this [early draft publication](https://docs.google.com/document/d/1YIUjpKpcpwa_RowHxgI8L-ZnUoRA7uB3XWP6wLT-hEg/edit?usp=sharing)
 
+
+# Extra reading:
+
+Risk assessment of R packages in Pharma: 
+https://github.com/pharmaR/case_studies/blob/main/Merck_KGaA_Rpkg_validation_220202.pdf
+https://github.com/pharmaR/case_studies/blob/main/Novartis_Rpkg_validation_20220509.pdf
+https://github.com/pharmaR/case_studies/blob/main/Roche_Rpkg_validation_2022.pdf
+
+
