@@ -99,3 +99,7 @@ https://github.com/pharmaR/case_studies/blob/main/Novartis_Rpkg_validation_20220
 https://github.com/pharmaR/case_studies/blob/main/Roche_Rpkg_validation_2022.pdf
 
 
+Similar packages:
+
+https://github.com/Genentech/covtracer
+https://github.com/pharmaR/riskmetric
