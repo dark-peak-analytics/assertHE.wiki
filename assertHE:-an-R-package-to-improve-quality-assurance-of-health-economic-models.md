@@ -1,7 +1,5 @@
 Welcome to the assertHE wiki!
 
-I will describe the vision for the project in the section below.
-
 # Objectives  
 - To provide those building models in R with a set of tools to help reduce the probability of errors in their code.  
 - To provide those reviewing models built in R with some information about the codebase including how and where the code has been tested.
@@ -42,30 +40,24 @@ This provides a lot of information for a reviewer as to the extent to which the 
 
 In short - reviewers spend less time searching for bugs and checking code, more time critically appraising the model!
 
-# Nice to have
+# Visualizer 
 
-Ideally a separate function will then provide information about how these functions fit together:
-
-```
-assertHE::visualise_model("path_to_directory")
-```
-
-This will produce a diagram which shows how the functions are used together (i.e. which functions call each other). This gives some indication of how to review the model since reviewers will be able to see the edge functions (ones that should be easy to review in isolation) and the interior functions which both call and are called by other functions. It will also highlight functions that are not called by other functions. The below is an example of using the [pkgnet](https://github.com/uptake/pkgnet) to assess the open source example R package [sicksickerPack](https://github.com/dark-peak-analytics/sicksickerPack) which can be recreated using the following code. Note: This is for a **package**, and it is likely in the short term that models will not always be built in **packages** so we may want to think about whether we can adapt this for a **project**.
+I have now created a new function `visualise_project` which creates a visual representation of how the model functions fit together. It currently only shows the custom functions built by the modeller (it doesn't show external package functions or base functions - which would be overwhelming).
 
 ```
-# install sicksickerPack
-devtools::install_github("dark-peak-analytics/sicksickerPack") # from GitHub
-library(sicksickerPack)
-
-# install pkgnet
-install.packages("pkgnet") # from CRAN
-
-# create package report
-pkgnet::CreatePackageReport('sicksickerPack')
-
+assertHE::visualise_project(project_path = ".",
+                            foo_path = "R",
+                            test_path = "tests/testthat")
 ```
 
-![image](https://github.com/dark-peak-analytics/assertHE/assets/41961614/32c64391-68a9-49aa-84a7-9e9027d8ea70)
+Produces this interactive visual ... 
+
+![image](https://github.com/dark-peak-analytics/assertHE/assets/41961614/acc53ca9-aef7-4f57-b9eb-7f460402aeae)
+
+... which shows how the functions are used together (i.e. which functions call each other). This gives some indication of how to review the model since reviewers will be able to see the edge functions (ones that should be easy to review in isolation) and the interior functions which both call and are called by other functions. It will also highlight functions that are not called by other functions. The below is an example of using the function to assess its own code. The red nodes are the ones without tests, the green nodes are the ones with tests. When hovering over a function we can see more information including where it is defined (file and line number) and where the test (if any) resides.
+
+![image](https://github.com/dark-peak-analytics/assertHE/assets/41961614/1980da7f-33e6-4527-a43c-04f0b64b6937)
+
 
 # What does success look like
 
